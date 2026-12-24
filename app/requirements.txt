@@ -1,6 +1,6 @@
-fastapi==0.165.0
-uvicorn[standard]==0.34.0
-psycopg[binary]==3.2.3
-psycopg-pool==3.3.3
-prometheus-client==0.26.0
-redis==5.2.1
+fastapi==0.168.4
+uvicorn[standard]==0.58.0
+psycopg[binary]==3.3.10
+psycopg-pool==3.3.4
+prometheus-client==0.27.0
+redis==5.3.1
